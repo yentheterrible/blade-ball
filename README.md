@@ -4,4 +4,4 @@ An experiment with ball trajectory estimation and parry timing in Roblox Blade B
 
 [bladeball.luau](bladeball.luau) contains the client, input handling and UI. It uses a separate UI dependency, and persistent settings are disabled in the source.
 
-The published build is `auto-parry-1`. The UI dependency and current game compatibility haven't been verified. Use only in environments where client modifications are permitted.
+**Status: not running.** The published build is `auto-parry-1`, but the configured UI repository is no longer available. Current game compatibility has not been tested. Use only in environments where client modifications are permitted.
